@@ -3,9 +3,9 @@
 import os
 import pandas as pd
 
-data = {'name':['hrithik', 'alice', 'bob', 'maria'],
-        'place': ['galway', 'porto', 'cork', 'dublin'],
-        'age':[28, 32, 40, 50]}
+data = {'name':['hrithik', 'alice', 'bob', 'maria', 'aoife'],
+        'place': ['galway', 'porto', 'cork', 'dublin', 'limerick'],
+        'age':[28, 32, 40, 50, 36]}
 
 df = pd.DataFrame(data=data)
 
